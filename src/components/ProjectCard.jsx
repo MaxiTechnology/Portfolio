@@ -8,7 +8,7 @@ export default function ProjectCard({ project }) {
       <header className="project-header">
         <span className="project-category">{category}</span>
         <h2>{title}</h2>
-        <span className="project-status">{status}</span>
+        <span className="project-status" data-status={status}>{status}</span>
       </header>
       <div className="project-details">
         <p>{description}</p>

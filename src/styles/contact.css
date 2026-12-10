@@ -14,6 +14,42 @@
   border-top: 1px solid var(--border);
 }
 .collaboration h2 { margin-bottom: 1rem; }
+.collaboration-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border: 1px solid var(--border);
+  border-radius: 0.65rem;
+  background: var(--surface);
+}
+.collaboration-list li + li { border-top: 1px solid var(--border); }
+.collaboration-list button {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  width: 100%;
+  min-height: 44px;
+  padding: 0.6rem 1rem;
+  border: 0;
+  border-radius: 0.55rem;
+  background: transparent;
+  color: var(--primary);
+  font-weight: 600;
+  text-align: left;
+}
+.collaboration-list button:hover,
+.collaboration-list button[aria-expanded="true"] { background: var(--tint); color: var(--accent); }
+.collaboration-chevron {
+  width: 0.55rem;
+  height: 0.55rem;
+  flex-shrink: 0;
+  border-right: 2px solid currentColor;
+  border-bottom: 2px solid currentColor;
+  transform: rotate(45deg);
+}
+.collaboration-list button[aria-expanded="true"] .collaboration-chevron { transform: rotate(225deg); }
+.collaboration-list p { margin: 0; padding: 0.65rem 1rem 1rem; }
 
 .contact-form {
   grid-area: form;

@@ -12,9 +12,9 @@ export const projects = [
   {
     id: 'supplier-smart',
     title: 'SUPPLIER-SMART DSS — Intelligent Supplier Selection Decision Support System',
-    category: 'Procurement analytics',
-    status: 'In development',
-    description: 'Purchasing teams can compare suppliers against weighted criteria such as price and quality. The system ranks eligible suppliers with TOPSIS and lets reviewers see how different weights affect the result.',
+    category: 'Intelligent Decision Support System',
+    status: 'Working MVP',
+    description: 'This working MVP helps purchasing teams compare suppliers and document their choice. Teams can manage suppliers, define criteria such as price and quality, and assign weights manually, through pairwise comparisons (AHP), or with AI assistance. The system ranks eligible suppliers with TOPSIS and lets reviewers test how changing the weights affects the ranking before recording a final decision.',
     technologies: ['React', 'TypeScript', 'Python', 'FastAPI', 'PostgreSQL'],
     githubUrl: 'https://github.com/MaxiTechnology/SDSS',
   },
