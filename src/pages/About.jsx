@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom'
-import { education, experience, training, skills, careerInterests } from '../data/profile.js'
+import { education, experience, research, training, skills, volunteering, careerInterests } from '../data/profile.js'
 import '../styles/about.css'
 
 // Education, work and training entries share the same simple card layout.
@@ -47,6 +47,7 @@ export default function About() {
       </section>
 
       <BackgroundSection heading="Education" entries={education} />
+      <BackgroundSection heading="Research" entries={research} />
 
       <section className="section leadership">
         <h2>Entrepreneurship &amp; Business Leadership</h2>
@@ -101,6 +102,7 @@ export default function About() {
       </section>
 
       <BackgroundSection heading="Professional Training" entries={training} />
+      <BackgroundSection heading="Volunteering" entries={volunteering} />
 
       <section className="section career-vision">
         <h2>Professional Interests &amp; Career Vision</h2>
