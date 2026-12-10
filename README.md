@@ -82,6 +82,10 @@ npm run preview
 
 Lint checks the source for common mistakes. The build writes optimized files to `dist/`. Preview serves that build locally at the printed URL so you can test the result.
 
+## Publishing the CV
+
+Place the PDF approved for public download at `public/documents/Maxwell_Tawiah_CV.pdf`, then build and deploy. The About page shows **Download CV** when the file is present at build time.
+
 ## Contact form
 
 React validates the name, email and message, then creates a prefilled email link. The visitor can edit the form, open the draft in their configured email app and send it there. The shared footer provides direct email and LinkedIn links alongside the other contact platforms. The form keeps entries in component state and requires no backend.
@@ -96,7 +100,7 @@ Master's Student — IT Innovations in Business, Ural Federal University
 
 ## Deployment
 
-The [live portfolio](https://personalportfolio-nine-delta.vercel.app/) is deployed on Vercel. The rewrites in `vercel.json` let visitors open or refresh the About, Projects and Contact pages directly.
+The [live portfolio](https://personalportfolio-nine-delta.vercel.app/) is deployed on Vercel. Vite uses the titles and descriptions in `src/data/pages.js` to build an HTML entry for each public route. Vercel serves that entry on a direct visit, so sharing services can read its metadata before React loads. React renders the page content and updates the metadata during navigation.
 
 ## Academic purpose
 

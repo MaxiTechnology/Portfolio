@@ -25,3 +25,4 @@
   .background-card { gap: 0.6rem; }
   .background-card > div + div { padding-left: 0; border-left: 0; }
 }
+.about-intro .button { gap: 0.5rem; }

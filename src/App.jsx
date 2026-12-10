@@ -6,11 +6,25 @@ import Home from './pages/Home.jsx'
 import About from './pages/About.jsx'
 import Projects from './pages/Projects.jsx'
 import Contact from './pages/Contact.jsx'
+import { pages, siteUrl } from './data/pages.js'
 
 export default function App() {
   const { pathname } = useLocation()
   const navigationType = useNavigationType()
   const mainContent = useRef(null)
+
+  // Keep the tab title and sharing metadata in sync during in-app navigation.
+  useEffect(() => {
+    const route = pathname.replace(/\/$/, '') || '/'
+    const page = pages[route]
+    if (!page) return
+    document.title = page.title
+    document.querySelector('meta[name="description"]').content = page.description
+    document.querySelector('meta[property="og:title"]').content = page.title
+    document.querySelector('meta[property="og:description"]').content = page.description
+    document.querySelector('meta[property="og:url"]').content = siteUrl + route
+    document.querySelector('link[rel="canonical"]').href = siteUrl + route
+  }, [pathname])
 
   // Start a new page at its heading. Leave history navigation to the browser.
   useEffect(() => {

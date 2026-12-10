@@ -8,6 +8,8 @@ export const projects = [
     technologies: ['React', 'Vite', 'Cloudflare Workers', 'Cloudflare D1', 'Leaflet'],
     githubUrl: 'https://github.com/MaxiTechnology/CIVIC-DESK/tree/vercel-compatible',
     demoUrl: 'https://mvts-municipal-new-work.blitheseal5.chatgpt.site',
+    screenshot: '/projects/city-desk.webp',
+    screenshotAlt: 'CITY-DESK resident portal with options to submit a complaint or track its progress.',
   },
   {
     id: 'supplier-smart',
@@ -17,6 +19,10 @@ export const projects = [
     description: 'This working MVP helps purchasing teams compare suppliers and document their choice. Teams can manage suppliers, define criteria such as price and quality, and assign weights manually, through pairwise comparisons (AHP), or with AI assistance. The system ranks eligible suppliers with TOPSIS and lets reviewers test how changing the weights affects the ranking before recording a final decision.',
     technologies: ['React', 'TypeScript', 'Python', 'FastAPI', 'PostgreSQL'],
     githubUrl: 'https://github.com/MaxiTechnology/SDSS',
+    demoUrl: 'https://ssdss-vras.onrender.com/',
+    demoNote: 'The supplier workspace requires sign-in.',
+    screenshot: '/projects/supplier-smart.webp',
+    screenshotAlt: 'SUPPLIER-SMART DSS sign-in screen for the supplier evaluation workspace.',
   },
   {
     id: 'portfolio',
@@ -26,5 +32,8 @@ export const projects = [
     description: 'I built this site for my Web Technologies in Business course. It brings my background, project work and contact details together in a responsive, four-page React application.',
     technologies: ['React', 'React Router', 'JavaScript', 'HTML', 'CSS', 'Vite'],
     githubUrl: 'https://github.com/MaxiTechnology/Portfolio',
+    demoUrl: 'https://personalportfolio-nine-delta.vercel.app/',
+    screenshot: '/projects/portfolio.webp',
+    screenshotAlt: 'Portfolio homepage with Maxwell Tawiah’s introduction, portrait and areas of expertise.',
   },
 ]

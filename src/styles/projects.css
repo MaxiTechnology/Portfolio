@@ -27,8 +27,55 @@
 .project-details h3 { font-size: 1.05rem; }
 .technology-list { list-style: none; display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 0.75rem 0 0; padding: 0; }
 .technology-list li { border-radius: 0.4rem; background: var(--background); border: 1px solid var(--border); padding: 0.15rem 0.5rem; font-size: 0.9rem; }
-.project-actions { display: grid; justify-items: start; gap: 0.65rem; margin-top: auto; }
-.project-repository { gap: 0.6rem; }
+.project-actions { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: auto; }
+.project-actions .button { gap: 0.45rem; padding-inline: 0.7rem; }
+.demo-note { font-size: 0.9rem; }
+.screenshot-preview {
+  position: relative;
+  width: 100%;
+  padding: 0;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 0.5rem;
+  cursor: zoom-in;
+}
+.screenshot-preview:hover { border-color: var(--accent); }
+.screenshot-preview img { width: 100%; border-radius: inherit; }
+.screenshot-preview span {
+  position: absolute;
+  right: 0.4rem;
+  bottom: 0.4rem;
+  padding: 0 0.4rem;
+  background: var(--primary);
+  color: var(--surface);
+  border-radius: 0.3rem;
+}
+.screenshot-dialog {
+  width: min(94vw, 75rem);
+  max-height: 92vh;
+  padding: 0.75rem;
+  border: 1px solid var(--border);
+  border-radius: 0.75rem;
+  color: var(--primary);
+}
+.screenshot-dialog::backdrop { background: rgb(15 23 42 / 78%); }
+.screenshot-toolbar { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin-bottom: 0.75rem; }
+.screenshot-dialog img { width: 100%; max-height: 70vh; object-fit: contain; }
+.case-study { border-top: 1px solid var(--border); }
+.case-study summary {
+  padding-block: 0.75rem;
+  color: var(--accent);
+  font-weight: 650;
+  cursor: pointer;
+}
+.case-study summary:hover { text-decoration: underline; }
+.case-study section { margin: 0.5rem 0 1.25rem; }
+.case-study h3 { margin-bottom: 0.4rem; }
+/* A long case study should only extend the card being read. */
+.project-grid:has(.case-study[open]) .project-card {
+  align-self: start;
+  grid-template-rows: auto auto;
+}
 @media (max-width: 1100px) {
   .project-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }

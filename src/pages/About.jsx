@@ -34,6 +34,16 @@ export default function About() {
         <p>My academic background in accounting and social change communication, combined with professional experience in financial management, data analytics, information technology and entrepreneurship, has shaped my multidisciplinary approach to solving business and organizational challenges.</p>
         <p>I am passionate about leveraging artificial intelligence, data-driven technologies, financial technology and innovative information systems to improve decision-making, enhance business efficiency and support digital transformation.</p>
         <p>My ambition is to build innovative technology-driven businesses that deliver practical solutions, create sustainable value and contribute to economic and technological development.</p>
+        {import.meta.env.HAS_APPROVED_CV && (
+          <div className="actions">
+            <a className="button secondary" href="/documents/Maxwell_Tawiah_CV.pdf" download>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
+                <path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4" />
+              </svg>
+              Download CV
+            </a>
+          </div>
+        )}
       </section>
 
       <BackgroundSection heading="Education" entries={education} />
