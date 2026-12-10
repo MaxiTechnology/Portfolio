@@ -34,7 +34,7 @@ export const experience = [
   {
     "title": "Field Officer",
     "organization": "Ghana Statistical Service",
-    "period": "October 2024 – September 2025",
+    "period": "October 2024 – December 2025",
     "description": "Participated in informal cross-border trade data collection, data validation, quality assurance and statistical reporting."
   },
   {
