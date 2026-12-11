@@ -6,14 +6,15 @@ export default function ProjectCard({ project }) {
   const { title, category, status, description, technologies, githubUrl, demoUrl } = project
 
   return (
-    <article className="card project-card">
+    <article className={project.screenshotAboveTitle ? 'card project-card screenshot-first' : 'card project-card'}>
       <header className="project-header">
+        {project.screenshotAboveTitle && <ProjectScreenshot project={project} />}
         <span className="project-category">{category}</span>
         <h2>{title}</h2>
         <span className="project-status" data-status={status}>{status}</span>
       </header>
       <div className="project-details">
-        <ProjectScreenshot project={project} />
+        {!project.screenshotAboveTitle && <ProjectScreenshot project={project} />}
         <p>{description}</p>
         <div>
           <h3>Technologies used</h3>

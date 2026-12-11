@@ -21,8 +21,11 @@ export const projects = [
     githubUrl: 'https://github.com/MaxiTechnology/SDSS',
     demoUrl: 'https://ssdss-vras.onrender.com/',
     demoNote: 'The supplier workspace requires sign-in.',
-    screenshot: '/projects/supplier-smart.webp',
-    screenshotAlt: 'SUPPLIER-SMART DSS sign-in screen for the supplier evaluation workspace.',
+    screenshot: '/projects/supplier-smart-dashboard.webp',
+    screenshotAboveTitle: true,
+    screenshotWidth: 2496,
+    screenshotHeight: 1404,
+    screenshotAlt: 'SUPPLIER-SMART DSS dashboard showing three sample projects, five supplier entries, workflow statuses and recent project activity.',
   },
   {
     id: 'portfolio',

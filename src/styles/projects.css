@@ -13,6 +13,10 @@
   transition: border-color 180ms, box-shadow 180ms;
 }
 .project-card:hover { border-color: #b6ccfa; box-shadow: 0 6px 20px #0f172a0d; }
+/* Keep the taller dashboard header independent of its neighbours. */
+.project-card.screenshot-first { grid-template-rows: auto 1fr; }
+.screenshot-first .screenshot-preview { margin-bottom: 1rem; }
+.screenshot-first .screenshot-preview img { aspect-ratio: 16 / 10; object-fit: contain; }
 .project-header { display: flex; flex-direction: column; align-items: flex-start; padding: 1.5rem; background: var(--tint); border-radius: 0.85rem 0.85rem 0 0; border-bottom: 1px solid var(--border); }
 .project-category { color: var(--accent); font-weight: 650; }
 .project-header h2 { font-size: clamp(1.55rem, 2.2vw, 2rem); margin-block: 0.75rem 1rem; }
