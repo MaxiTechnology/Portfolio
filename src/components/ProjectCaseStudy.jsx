@@ -1,6 +1,11 @@
+import { Link } from 'react-router-dom'
 import { caseStudies } from '../data/caseStudies.js'
 
 export default function ProjectCaseStudy({ project }) {
+  if (project.caseStudyUrl) {
+    return <Link className="button secondary" to={project.caseStudyUrl}>View Case Study</Link>
+  }
+
   return (
     <details className="case-study">
       <summary aria-label={`View Project Details for ${project.title}`}>View Project Details</summary>

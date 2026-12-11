@@ -13,10 +13,6 @@
   transition: border-color 180ms, box-shadow 180ms;
 }
 .project-card:hover { border-color: #b6ccfa; box-shadow: 0 6px 20px #0f172a0d; }
-/* Keep the taller dashboard header independent of its neighbours. */
-.project-card.screenshot-first { grid-template-rows: auto 1fr; }
-.screenshot-first .screenshot-preview { margin-bottom: 1rem; }
-.screenshot-first .screenshot-preview img { aspect-ratio: 16 / 10; object-fit: contain; }
 .project-header { display: flex; flex-direction: column; align-items: flex-start; padding: 1.5rem; background: var(--tint); border-radius: 0.85rem 0.85rem 0 0; border-bottom: 1px solid var(--border); }
 .project-category { color: var(--accent); font-weight: 650; }
 .project-header h2 { font-size: clamp(1.55rem, 2.2vw, 2rem); margin-block: 0.75rem 1rem; }
@@ -44,7 +40,7 @@
   cursor: zoom-in;
 }
 .screenshot-preview:hover { border-color: var(--accent); }
-.screenshot-preview img { width: 100%; border-radius: inherit; }
+.screenshot-preview img { width: 100%; aspect-ratio: 16 / 9; object-fit: contain; background: var(--tint); border-radius: inherit; }
 .screenshot-preview span {
   position: absolute;
   right: 0.4rem;
@@ -75,14 +71,48 @@
 .case-study summary:hover { text-decoration: underline; }
 .case-study section { margin: 0.5rem 0 1.25rem; }
 .case-study h3 { margin-bottom: 0.4rem; }
-/* A long case study should only extend the card being read. */
+/* When a study opens, keep the shared header row and end each card at its own content. */
 .project-grid:has(.case-study[open]) .project-card {
+  border-color: transparent;
+  background: transparent;
+  box-shadow: none;
+}
+.project-grid:has(.case-study[open]) .project-header {
+  outline: 1px solid var(--border);
+}
+.project-grid:has(.case-study[open]) .project-details {
   align-self: start;
-  grid-template-rows: auto auto;
+  background: var(--surface);
+  border-radius: 0 0 0.85rem 0.85rem;
+  outline: 1px solid var(--border);
 }
 @media (max-width: 1100px) {
   .project-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 650px) {
   .project-grid { grid-template-columns: 1fr; }
+}
+
+.study-intro, .study-sections, .study-methods, .study-features {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem 2.5rem;
+}
+.study-intro { grid-template-columns: 2fr 3fr; align-items: center; margin-block: 2rem 3rem; }
+.study-intro h1 { font-size: clamp(2.35rem, 4vw, 3.75rem); }
+.study-intro .project-status { display: inline-block; margin-top: 1rem; }
+.study-intro figure { margin: 0; min-width: 0; }
+.study-intro figcaption { margin-top: 0.4rem; color: var(--muted); font-size: 0.9rem; }
+.study-sections section { padding-block: 1.5rem 0.5rem; border-top: 1px solid var(--border); }
+.study-sections h2 { font-size: clamp(1.5rem, 2.5vw, 2rem); }
+.study-wide { grid-column: 1 / -1; }
+.study-features { padding-left: 1.2rem; row-gap: 0.65rem; }
+.study-features li::marker { color: var(--accent); }
+.study-methods { margin-bottom: 0; }
+.study-methods dt { font-weight: 650; }
+.study-methods dd { margin: 0.3rem 0 0; color: var(--muted); }
+.study-links { margin-top: 2rem; padding-top: 1.5rem; border-top: 1px solid var(--border); }
+.study-links .demo-note { margin: 0.5rem 0 1.5rem; }
+@media (max-width: 760px) {
+  .study-intro, .study-sections, .study-methods, .study-features { grid-template-columns: 1fr; }
 }

@@ -1,5 +1,5 @@
-import { readFileSync, writeFileSync } from 'node:fs'
-import { join } from 'node:path'
+import { mkdirSync, readFileSync, writeFileSync } from 'node:fs'
+import { dirname, join } from 'node:path'
 import { pages, siteUrl } from '../src/data/pages.js'
 
 function escapeHtml(text) {
@@ -30,7 +30,9 @@ export default function pageHtml() {
       const template = readFileSync(join(options.dir, 'index.html'), 'utf8')
       for (const route of Object.keys(pages)) {
         const name = route === '/' ? 'index' : route.slice(1)
-        writeFileSync(join(options.dir, name + '.html'), renderPage(template, route))
+        const file = join(options.dir, name + '.html')
+        mkdirSync(dirname(file), { recursive: true })
+        writeFileSync(file, renderPage(template, route))
       }
     },
   }

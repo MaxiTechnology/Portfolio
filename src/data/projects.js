@@ -22,7 +22,7 @@ export const projects = [
     demoUrl: 'https://ssdss-vras.onrender.com/',
     demoNote: 'The supplier workspace requires sign-in.',
     screenshot: '/projects/supplier-smart-dashboard.webp',
-    screenshotAboveTitle: true,
+    caseStudyUrl: '/projects/supplier-smart',
     screenshotWidth: 2496,
     screenshotHeight: 1404,
     screenshotAlt: 'SUPPLIER-SMART DSS dashboard showing three sample projects, five supplier entries, workflow statuses and recent project activity.',
