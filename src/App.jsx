@@ -5,7 +5,7 @@ import Footer from './components/Footer.jsx'
 import Home from './pages/Home.jsx'
 import About from './pages/About.jsx'
 import Projects from './pages/Projects.jsx'
-import SupplierSmartCaseStudy from './pages/SupplierSmartCaseStudy.jsx'
+import ProjectCaseStudyPage from './pages/ProjectCaseStudyPage.jsx'
 import Contact from './pages/Contact.jsx'
 import { pages, siteUrl } from './data/pages.js'
 
@@ -44,7 +44,8 @@ export default function App() {
           <Route path="/" element={<Home />} />
           <Route path="/about" element={<About />} />
           <Route path="/projects" element={<Projects />} />
-          <Route path="/projects/supplier-smart" element={<SupplierSmartCaseStudy />} />
+          <Route path="/projects/city-desk" element={<ProjectCaseStudyPage projectId="civic-desk" />} />
+          <Route path="/projects/supplier-smart" element={<ProjectCaseStudyPage projectId="supplier-smart" />} />
           <Route path="/contact" element={<Contact />} />
         </Routes>
       </main>

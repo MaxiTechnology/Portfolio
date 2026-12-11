@@ -2,6 +2,7 @@
   "rewrites": [
     { "source": "/about", "destination": "/about.html" },
     { "source": "/projects", "destination": "/projects.html" },
+    { "source": "/projects/city-desk", "destination": "/projects/city-desk.html" },
     { "source": "/projects/supplier-smart", "destination": "/projects/supplier-smart.html" },
     { "source": "/contact", "destination": "/contact.html" }
   ]

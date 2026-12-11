@@ -5,23 +5,24 @@ import { caseStudies } from '../data/caseStudies.js'
 import { projects } from '../data/projects.js'
 import '../styles/projects.css'
 
-export default function SupplierSmartCaseStudy() {
-  const project = projects.find(project => project.id === 'supplier-smart')
+export default function ProjectCaseStudyPage({ projectId }) {
+  const project = projects.find(project => project.id === projectId)
   const study = caseStudies[project.id]
+  const [name, subtitle] = project.title.split(' — ')
 
   return (
-    <article className="supplier-study">
+    <article>
       <Link to="/projects">← Back to My Projects</Link>
       <div className="study-intro">
         <header>
-          <h1>SUPPLIER-SMART DSS</h1>
-          <p className="page-subtitle">Intelligent Supplier Selection Decision Support System</p>
+          <h1>{name}</h1>
+          <p className="page-subtitle">{subtitle}</p>
           <span className="project-status" data-status={project.status}>{project.status}</span>
-          <p>Compare suppliers against a common set of criteria, rank eligible offers and document the reasoning behind a decision.</p>
+          <p>{study.intro || project.description}</p>
         </header>
         <figure>
           <ProjectScreenshot project={project} />
-          <figcaption>The Dashboard shows workflow status and recent activity for three sample projects.</figcaption>
+          <figcaption>{study.caption || project.screenshotAlt}</figcaption>
         </figure>
       </div>
       <div className="study-sections">
@@ -57,7 +58,7 @@ export default function SupplierSmartCaseStudy() {
       </div>
       <footer className="study-links">
         <ProjectActions project={project} />
-        <p className="demo-note">{project.demoNote}</p>
+        {project.demoNote && <p className="demo-note">{project.demoNote}</p>}
         <Link className="button secondary" to="/projects">Back to My Projects</Link>
       </footer>
     </article>

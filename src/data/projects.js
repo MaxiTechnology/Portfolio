@@ -9,6 +9,7 @@ export const projects = [
     githubUrl: 'https://github.com/MaxiTechnology/CIVIC-DESK/tree/vercel-compatible',
     demoUrl: 'https://mvts-municipal-new-work.blitheseal5.chatgpt.site',
     screenshot: '/projects/city-desk.webp',
+    caseStudyUrl: '/projects/city-desk',
     screenshotAlt: 'CITY-DESK resident portal with options to submit a complaint or track its progress.',
   },
   {

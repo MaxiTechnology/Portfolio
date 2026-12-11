@@ -17,6 +17,10 @@ export const pages = {
     title: 'Contact & Collaboration | Maxwell Tawiah',
     description: 'Contact Maxwell Tawiah about business, technology and research collaborations. Explore seven areas of interest and prepare an email introduction.',
   },
+  '/projects/city-desk': {
+    title: 'CITY-DESK Case Study | Maxwell Tawiah',
+    description: 'Explore how the CITY-DESK prototype helps residents track service complaints and officers prioritise cases using evidence and explainable weighted scores.',
+  },
   '/projects/supplier-smart': {
     title: 'SUPPLIER-SMART DSS Case Study | Maxwell Tawiah',
     description: 'Explore how the SUPPLIER-SMART DSS Working MVP compares suppliers, ranks eligible offers with TOPSIS and records the reasoning behind a final decision.',

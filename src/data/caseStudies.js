@@ -1,39 +1,25 @@
 export const caseStudies = {
-  'civic-desk': [
-    {
-      heading: 'Project overview',
-      text: 'Residents can report service problems and track a case. Officers review reports, assess their priority and record how each case was resolved.',
-    },
-    {
-      heading: 'Problem statement',
-      text: 'Two residents may report the same fault, while a newer report may describe a greater safety risk. Arrival order alone gives an officer little basis for deciding which case to review first.',
-    },
-    {
-      heading: 'Project objective',
-      text: 'Give officers a consistent way to compare reports and show residents how to follow the progress of their own case.',
-    },
-    {
-      heading: 'Implemented solution',
-      text: 'Residents choose a service category when reporting an issue. Officers verify the information before the system calculates a priority recommendation.',
-    },
-    {
-      heading: 'Key features',
-      text: 'Private case tracking, an evidence and map view, a case activity log and a recorded reason for accepting or overriding a priority recommendation.',
-    },
-    {
-      heading: 'Methodology and technologies',
-      text: 'The React interface uses Leaflet for maps and Cloudflare D1 for case records. The score combines public safety, seriousness, population affected, service impact and waiting time. Officers can inspect each criterion’s contribution.',
-    },
-    {
-      heading: 'Current results and development status',
-      text: 'The working prototype supports complaint tracking and explainable manual scoring. Cases with missing evidence stay pending. The published version has no connected AI analysis provider.',
-    },
-    {
-      heading: 'Future improvements',
-      text: 'A future evaluation could test duplicate-report suggestions and AI-assisted classification against officer judgements before either influences the queue.',
-    },
-  ],
+  'civic-desk': {
+    overview: 'Residents can report service problems and track a case. Officers review reports, assess their priority and record how each case was resolved.',
+    problem: 'Two residents may report the same fault, while a newer report may describe a greater safety risk. Arrival order alone gives an officer little basis for deciding which case to review first.',
+    objectives: 'Give officers a consistent way to compare reports and show residents how to follow the progress of their own case.',
+    solution: 'Residents choose a service category when reporting an issue. Officers verify the information before the system calculates a priority recommendation.',
+    features: [
+      'Residents can track their cases privately.',
+      'Officers can review supporting evidence and view the location on a map.',
+      'A case activity log records progress.',
+      'Officers record their reason for accepting or overriding a priority recommendation.',
+    ],
+    methods: [
+      { name: 'Weighted priority score', text: 'The score combines public safety, seriousness, population affected, service impact and waiting time. Officers can inspect each criterion’s contribution.' },
+      { name: 'Mapping and case records', text: 'The React interface uses Leaflet for maps and Cloudflare D1 for case records.' },
+    ],
+    status: 'The working prototype supports complaint tracking and explainable manual scoring. Cases with missing evidence stay pending. The published version has no connected AI analysis provider.',
+    future: 'A future evaluation could test duplicate-report suggestions and AI-assisted classification against officer judgements before either influences the queue.',
+  },
   'supplier-smart': {
+    intro: 'Compare suppliers against a common set of criteria, rank eligible offers and document the reasoning behind a decision.',
+    caption: 'The Dashboard shows workflow status and recent activity for three sample projects.',
     overview: 'Individuals and teams can use the Working MVP to compare suppliers, explore trade-offs and record a final choice. Each project has its own suppliers, requirements and evaluation criteria.',
     problem: 'A lower price can come with a longer delivery time, lower quality or less reliable service. Reviewers need to distinguish requirements every supplier must meet from preferences they can weigh against each other.',
     objectives: 'Give every eligible supplier the same evaluation criteria. Make the importance of each criterion and the reasons for the final choice visible to everyone reviewing the decision.',

@@ -18,12 +18,13 @@ Build a React application with reusable components, React Router navigation, pro
 | Home | `/` | Professional introduction and areas of interest |
 | About Me | `/about` | Education, experience, entrepreneurship and skills |
 | Projects | `/projects` | Academic and personal projects |
+| CITY-DESK case study | `/projects/city-desk` | Resident portal, complaint prioritisation and development status |
 | SUPPLIER-SMART DSS case study | `/projects/supplier-smart` | Dashboard, evaluation workflow, methods and development status |
 | Contact | `/contact` | Collaboration information and frontend contact form |
 
 ## Features
 
-- The four main pages and the supplier case study share a navigation bar and footer. Links switch pages through React Router, and a hamburger menu provides navigation on small screens.
+- The four main pages and both project case studies share a navigation bar and footer. Links switch pages through React Router, and a hamburger menu provides navigation on small screens.
 - The homepage pairs a short introduction and portrait with three areas of expertise. Each project card describes its purpose, status and technologies, with a public demo or source link when available.
 - CSS Grid and Flexbox adapt the layouts to the screen. Interactive elements have hover and keyboard focus styles, with reduced-motion support for transitions.
 - The contact form validates the visitor's name, email and message, focuses the first invalid field, and preserves input for correction.
@@ -42,7 +43,7 @@ src/
   components/                   Shared navigation, cards and contact form
     Navbar.jsx, Footer.jsx, HighlightCard.jsx, ProjectCard.jsx, ContactForm.jsx
   pages/                        One component per route
-    Home.jsx, About.jsx, Projects.jsx, SupplierSmartCaseStudy.jsx, Contact.jsx
+    Home.jsx, About.jsx, Projects.jsx, ProjectCaseStudyPage.jsx, Contact.jsx
   data/
     profile.js, projects.js     Education, skills, experience and project details
   styles/

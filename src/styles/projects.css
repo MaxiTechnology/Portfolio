@@ -112,7 +112,8 @@
 .study-methods dt { font-weight: 650; }
 .study-methods dd { margin: 0.3rem 0 0; color: var(--muted); }
 .study-links { margin-top: 2rem; padding-top: 1.5rem; border-top: 1px solid var(--border); }
-.study-links .demo-note { margin: 0.5rem 0 1.5rem; }
+.study-links .demo-note { margin-top: 0.5rem; }
+.study-links > .button { margin-top: 1.5rem; }
 @media (max-width: 760px) {
   .study-intro, .study-sections, .study-methods, .study-features { grid-template-columns: 1fr; }
 }
