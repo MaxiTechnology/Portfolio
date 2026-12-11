@@ -1,6 +1,6 @@
+import { Link } from 'react-router-dom'
 import ProjectActions from './ProjectActions.jsx'
 import ProjectScreenshot from './ProjectScreenshot.jsx'
-import ProjectCaseStudy from './ProjectCaseStudy.jsx'
 
 export default function ProjectCard({ project }) {
   const { title, category, status, description, technologies } = project
@@ -23,7 +23,7 @@ export default function ProjectCard({ project }) {
         </div>
         {project.demoNote && <p className="demo-note">{project.demoNote}</p>}
         <ProjectActions project={project} />
-        <ProjectCaseStudy project={project} />
+        <Link className="button secondary" to={project.caseStudyUrl}>View Case Study</Link>
       </div>
     </article>
   )

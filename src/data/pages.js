@@ -25,4 +25,8 @@ export const pages = {
     title: 'SUPPLIER-SMART DSS Case Study | Maxwell Tawiah',
     description: 'Explore how the SUPPLIER-SMART DSS Working MVP compares suppliers, ranks eligible offers with TOPSIS and records the reasoning behind a final decision.',
   },
+  '/projects/personal-portfolio': {
+    title: 'Personal Portfolio Website Case Study | Maxwell Tawiah',
+    description: 'Explore how Maxwell Tawiah built his responsive React portfolio, from reusable project cards and keyboard navigation to an email contact form and Vercel deployment.',
+  },
 }

@@ -16,7 +16,7 @@ export default function ProjectCaseStudyPage({ projectId }) {
       <div className="study-intro">
         <header>
           <h1>{name}</h1>
-          <p className="page-subtitle">{subtitle}</p>
+          <p className="page-subtitle">{subtitle || project.category}</p>
           <span className="project-status" data-status={project.status}>{project.status}</span>
           <p>{study.intro || project.description}</p>
         </header>

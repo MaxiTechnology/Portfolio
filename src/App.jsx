@@ -46,6 +46,7 @@ export default function App() {
           <Route path="/projects" element={<Projects />} />
           <Route path="/projects/city-desk" element={<ProjectCaseStudyPage projectId="civic-desk" />} />
           <Route path="/projects/supplier-smart" element={<ProjectCaseStudyPage projectId="supplier-smart" />} />
+          <Route path="/projects/personal-portfolio" element={<ProjectCaseStudyPage projectId="portfolio" />} />
           <Route path="/contact" element={<Contact />} />
         </Routes>
       </main>

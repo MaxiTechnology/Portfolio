@@ -41,38 +41,24 @@ export const caseStudies = {
     status: 'The Working MVP supports the workflow from supplier entry to a saved decision. An authorised user signs in to the hosted workspace. The ranking informs the reviewer’s final choice.',
     future: 'Future work identified in the project roadmap includes observed user trials and rehearsing deployment recovery with a separate test database.',
   },
-  'portfolio': [
-    {
-      heading: 'Project overview',
-      text: 'This portfolio brings my professional background, technology interests and academic projects together under my own name.',
-    },
-    {
-      heading: 'Problem statement',
-      text: 'A résumé gives a reader my background, but offers limited space to explore a working application or understand a project decision.',
-    },
-    {
-      heading: 'Project objective',
-      text: 'Give employers and potential collaborators a direct path from my introduction to project evidence and a way to contact me.',
-    },
-    {
-      heading: 'Implemented solution',
-      text: 'Four React Router pages share navigation and a footer. The Projects page pairs source links with live applications, screenshots and these case studies.',
-    },
-    {
-      heading: 'Key features',
-      text: 'Responsive layouts, keyboard-accessible controls, seven expandable collaboration areas, and a contact form that prepares an email draft.',
-    },
-    {
-      heading: 'Methodology and technologies',
-      text: 'React components render project data into consistent cards. CSS Grid and Flexbox adapt them to the screen. GitHub tracks the source, Vite builds the site and Vercel hosts the result.',
-    },
-    {
-      heading: 'Current results and development status',
-      text: 'The site is live. Visitors can open each page directly, browse the examples and prepare a message to review and send in their own email app.',
-    },
-    {
-      heading: 'Future improvements',
-      text: 'Future revisions can add evidence from completed projects and refresh the screenshots as the applications develop.',
-    },
-  ],
+  'portfolio': {
+    intro: 'I built this portfolio for my Web Technologies in Business course to give visitors a place to explore my work and contact me.',
+    overview: 'This portfolio brings my professional background, technology interests and academic projects together under my own name.',
+    problem: 'A résumé gives a reader my background, but offers limited space to explore a working application or understand a project decision.',
+    objectives: 'Give employers and potential collaborators a direct path from my introduction to project evidence and a way to contact me.',
+    solution: 'Home, About, Projects and Contact share navigation and a footer. The Projects page pairs source links with live applications, screenshots and dedicated case studies.',
+    features: [
+      'Responsive layouts adapt the site to desktop, tablet and mobile screens.',
+      'Visitors can navigate by keyboard and enlarge project screenshots.',
+      'Seven expandable collaboration areas describe opportunities to work together.',
+      'The contact form prepares an email draft for the visitor to review and send.',
+    ],
+    methods: [
+      { name: 'Components and routing', text: 'React components render project data into consistent cards. React Router connects each card to its case study.' },
+      { name: 'Responsive layout', text: 'CSS Grid arranges project cards into columns, and Flexbox lets buttons and technology tags wrap on smaller screens.' },
+      { name: 'Version control and deployment', text: 'GitHub tracks the source, Vite builds the site and Vercel hosts the result.' },
+    ],
+    status: 'The site is live. Visitors can open each page directly, browse the examples and prepare a message to review and send in their own email app.',
+    future: 'Future revisions can add evidence from completed projects and refresh the screenshots as the applications develop.',
+  },
 }

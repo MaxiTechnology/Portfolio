@@ -38,6 +38,7 @@ export const projects = [
     githubUrl: 'https://github.com/MaxiTechnology/Portfolio',
     demoUrl: 'https://personalportfolio-nine-delta.vercel.app/',
     screenshot: '/projects/portfolio.webp',
+    caseStudyUrl: '/projects/personal-portfolio',
     screenshotAlt: 'Portfolio homepage with Maxwell Tawiah’s introduction, portrait and areas of expertise.',
   },
 ]

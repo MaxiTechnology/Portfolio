@@ -61,31 +61,6 @@
 .screenshot-dialog::backdrop { background: rgb(15 23 42 / 78%); }
 .screenshot-toolbar { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin-bottom: 0.75rem; }
 .screenshot-dialog img { width: 100%; max-height: 70vh; object-fit: contain; }
-.case-study { border-top: 1px solid var(--border); }
-.case-study summary {
-  padding-block: 0.75rem;
-  color: var(--accent);
-  font-weight: 650;
-  cursor: pointer;
-}
-.case-study summary:hover { text-decoration: underline; }
-.case-study section { margin: 0.5rem 0 1.25rem; }
-.case-study h3 { margin-bottom: 0.4rem; }
-/* When a study opens, keep the shared header row and end each card at its own content. */
-.project-grid:has(.case-study[open]) .project-card {
-  border-color: transparent;
-  background: transparent;
-  box-shadow: none;
-}
-.project-grid:has(.case-study[open]) .project-header {
-  outline: 1px solid var(--border);
-}
-.project-grid:has(.case-study[open]) .project-details {
-  align-self: start;
-  background: var(--surface);
-  border-radius: 0 0 0.85rem 0.85rem;
-  outline: 1px solid var(--border);
-}
 @media (max-width: 1100px) {
   .project-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
